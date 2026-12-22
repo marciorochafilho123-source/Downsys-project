@@ -1,0 +1,10 @@
+{
+  "system": "Downsys",
+  "package": "Exemplo",
+  "boot": {
+    "iso": "sistema.iso",
+    "image": "sistema.img",
+    "usb_boot": true
+  },
+  "status": "development"
+}
