@@ -1,0 +1,13 @@
+{
+  "system": "Downsys",
+  "package": "Exemplo",
+  "format": ".downsys",
+  "version": "1.0.0",
+  "download": {
+    "image": "sistema.img",
+    "android": "cell.apk",
+    "ios": "cell.ipa",
+    "windows": "cell.exe"
+  },
+  "status": "development"
+}
