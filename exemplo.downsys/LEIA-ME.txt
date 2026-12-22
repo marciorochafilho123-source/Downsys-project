@@ -1,0 +1,20 @@
+DOWNSYS
+PACOTE: EXEMPLO
+
+Formato: .downsys
+Versão: 1.0.0
+
+ARQUIVOS:
+
+sistema.img
+cell.apk
+cell.ipa
+cell.exe
+
+IDENTIFICAÇÃO:
+
+Sistema: Downsys
+Nome: Exemplo
+Formato: .downsys
+
+Status: Em desenvolvimento
