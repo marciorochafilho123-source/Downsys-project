@@ -1,0 +1,14 @@
+{
+  "name": "Exemplo Downsys",
+  "id": "exemplo.downsys",
+  "version": "1.0.0",
+  "format": "downsys",
+  "description": "Pacote de sistemas operacionais",
+  "files": {
+    "image": "sistema.img",
+    "android": "cell.apk",
+    "ios": "cell.ipa",
+    "windows": "cell.exe"
+  },
+  "status": "development"
+}
