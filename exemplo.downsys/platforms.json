@@ -1,0 +1,22 @@
+{
+  "system": "Downsys",
+  "package": "Exemplo",
+  "platforms": {
+    "android": {
+      "file": "cell.apk",
+      "format": "APK"
+    },
+    "ios": {
+      "file": "cell.ipa",
+      "format": "IPA"
+    },
+    "windows": {
+      "file": "cell.exe",
+      "format": "EXE"
+    },
+    "usb": {
+      "file": "sistema.iso",
+      "format": "ISO"
+    }
+  }
+}
