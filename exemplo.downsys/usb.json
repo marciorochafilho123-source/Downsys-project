@@ -1,0 +1,11 @@
+{
+  "system": "Downsys",
+  "package": "Exemplo",
+  "usb_boot": {
+    "enabled": true,
+    "iso_file": "sistema.iso",
+    "bootable_media": "USB",
+    "mode": "installation"
+  },
+  "status": "development"
+}
